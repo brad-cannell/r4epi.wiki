@@ -20,6 +20,14 @@ The goals of this book are:
 
 5. To learn concepts with data instead of (or alongside) mathematical formulas and text descriptions, where possible. We find that it is easier for many people to understand new concepts by seeing them in action.
 
+# What’s different about this book?
+
+There are already several great Epidemiology textbooks out there (Modern Epi, Beyond the Basics, etc.). How is this book different?
+* This book is very visual. We make liberal use of pictures, diagrams, plots, R code, and analysis output.
+* This book uses a lot of data simulation to _show_ (as opposed to just _discuss_) many of the complex topics discussed in this text.
+* This book teaches readers how to _use_ R to _practice_ epidemiology.
+
+
 # Footnotes
 
 1. In this case, "tools for applied epidemiology" means    
