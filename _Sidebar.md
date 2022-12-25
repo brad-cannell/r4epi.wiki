@@ -2,9 +2,9 @@
 
 # R for Epidemiology Wiki
 
-* [[Home]]
+* [[Welcome]]
 
 ## Authoring Procedures
 * [[Formatting]]
 * [[Ideas]]
-* [Test](https://github.com/Netflix/Hystrix/wiki)
+
