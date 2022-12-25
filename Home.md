@@ -4,6 +4,8 @@ Welcome to the wiki for the [R for Epidemiology (R4Epi) textbook](https://www.r4
 
 If you notice an error or typo in the book, please see the [Contributing to R4Epi](https://www.r4epi.com/introduction.html#contributing-to-r4epi) section of the book, which will walk you through how to suggest edits. Alternatively, you can also create an issue in the [Issues section](https://github.com/brad-cannell/r4epi/issues) of this GitHub repository.
 
+This wiki can be edited directly through the web browser or locally in the r4epi.wiki file.
+
 # Goals
 
 The goals of the book are given in its [introduction](https://www.r4epi.com/introduction.html#goals). However, they are probably worth repeating in this wiki.
