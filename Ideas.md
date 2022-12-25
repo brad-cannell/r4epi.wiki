@@ -5,6 +5,9 @@
 * At the end of every chapter:
     * What questions should I be asking myself if I’m considering this design/analysis?
     * Where to turn next?
+* Start and end each chapter with major takeaways. I hate having to flip around the book.
+* If you reference tables or graphics again, show them again. I hate having to flip around the book.
+
 
 # Other texts/resources to use for inspiration
 
