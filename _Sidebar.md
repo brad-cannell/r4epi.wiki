@@ -2,7 +2,7 @@
 
 # R for Epidemiology Wiki
 
-* [[Welcome]]
+* [[Home]]
 
 ## Authoring Procedures
 * [[Formatting]]
