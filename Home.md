@@ -34,7 +34,7 @@ There are already several great Epidemiology textbooks out there. How is this bo
 Again, this wiki is primarily intended to be used to record procedures for authoring, developing, and formatting the book. Using the sidebar to the right ➡️
 
 
-# Footnotes
+**Footnotes**
 
 1. In this case, "tools for applied epidemiology" means    
   a. Understanding epidemiologic concepts.   
