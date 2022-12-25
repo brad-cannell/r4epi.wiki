@@ -1,4 +1,4 @@
-[[[https://user-images.githubusercontent.com/12264987/209455071-3e9c0d8d-5a30-485c-b3af-fb3f33d952ae.png alt="R4Epi Logo" width=50 height=58]]](https://d3js.org)
+<img align="left" src="r4epi_icon.png" alt="R4Epi hex logo" width="100" height="115" style="margin: 0 1em 0 1em">
 
 # R for Epidemiology Wiki
 
