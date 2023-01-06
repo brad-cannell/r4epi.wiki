@@ -3,6 +3,10 @@ Welcome to the R for Epidemiology wiki!
 
 <!-- Home.md is generated from Home.qmd Please edit that file -->
 
+# Contents
+
+1.  [Goals](#goals)
+
 Welcome to the wiki for the [R for Epidemiology (R4Epi)
 textbook](https://www.r4epi.com/)! This wiki is primarily intended to be
 used to record procedures for authoring, developing, and formatting the
