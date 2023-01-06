@@ -5,15 +5,17 @@ format: gfm
 
 <!-- Home.md is generated from Home.qmd Please edit that file -->
 
-# Contents
-
-1. [Goals](#goals)
-
 Welcome to the wiki for the [R for Epidemiology (R4Epi) textbook](https://www.r4epi.com/)! This wiki is primarily intended to be used to record procedures for authoring, developing, and formatting the book.
 
 If you notice an error or typo in the book, please see the [Contributing to R4Epi](https://www.r4epi.com/introduction.html#contributing-to-r4epi) section of the book, which will walk you through how to suggest edits. Alternatively, you can also create an issue in the [Issues section](https://github.com/brad-cannell/r4epi/issues) of this GitHub repository.
 
 This wiki can be edited directly through the web browser or cloned locally and edited in the `r4epi.wiki` file.
+
+# Contents
+
+<!-- If you add new sections, add them to the TOC here -->
+
+1. [Goals](#goals)
 
 # Goals
 
