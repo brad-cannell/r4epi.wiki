@@ -5,6 +5,6 @@
 * [[Home]]
 
 ## Authoring Procedures
-* [[Formatting]]
-* [[Ideas]]
-
+* [[Chapter Structure]]   
+* [[Formatting]]   
+* [[Ideas]]   
