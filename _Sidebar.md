@@ -6,5 +6,6 @@
 
 ## Authoring Procedures
 * [[Structure]]   
-* [[Formatting]]   
+* [[Formatting]]
+* [[Cache]]
 * [[Ideas]]   
