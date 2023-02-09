@@ -77,7 +77,8 @@ Add them into the R chapters in a code chunk using
 knitr::include_graphics(“img/path_to_file.png”). \* Set echo=FALSE \*
 Give the figure a caption using fig.cap=”Caption” if appropriate. \*
 Label the code chunk if you plan to cross-reference them. \*
-Cross-reference in text using @ref(label)
+Cross-reference in text using @ref(label) \* [R Notes section on
+images](https://brad-cannell.github.io/r_notes/book-chapters.html#text-conventions)
 
 Notes: \* Why have separate folders for Modules and R4Epi? Because
 modules will likely be more expensive than textbook chapters. The R4Epi
@@ -131,6 +132,22 @@ GitHub repository: https://github.com/FortAwesome/Font-Awesome R font
 awesome package: https://github.com/rstudio/fontawesome
 
 <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/crown.svg" width="50" height="50">
+
+## Citations
+
+To change the citation style, change the csl: argument in the YAML
+header of index.Rmd
+
+## Removing the title, author, and date from index.html
+
+We removed it in style.css, using a method from Stack Overflow.
+https://stackoverflow.com/questions/53399095/disable-title-author-in-the-html-output-of-bookdown
+
+## Raising the R4Epi logo
+
+To raise the logo vertically, you have to open index.html, then move the
+image tag above the h1 tag in the welcome div, or build the book using
+build_book.R. source(“R/build_book.R”)
 
 # Style Guide
 
