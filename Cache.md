@@ -45,4 +45,9 @@ will use our own chunk option to ensure that the cache is invalidated
 Instead of calling our chunk option `cache.extra`, which isn’t very
 descriptive, we will call it `cache.invalidate.if`. So, the entire chunk
 option will be written as:
-`cache = TRUE, cache.invalidate.if = tools::md5sum('file_name.ext')`
+`cache = TRUE, cache.invalidate.if = tools::md5sum('file_name.ext'`
+
+Actually, it seems like the
+`cache.invalidate.if = tools::md5sum('file_name.ext'` might be causing
+the code chunks to invalidate every time we build the book. We will
+remove that code chunk option for now and see if it causes any problems.
