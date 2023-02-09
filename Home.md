@@ -22,7 +22,9 @@ locally and edited in the `r4epi.wiki` file.
 
 <!-- If you add new sections, add them to the TOC here -->
 
-1.  [Goals](#goals)
+- [Goals](#goals)
+- [What’s different about this book?](#whats-different-about-this-book)
+- [What is contained in this wiki?](what-is-contained-in-this-wiki)
 
 # Goals
 
@@ -71,6 +73,8 @@ The goals of this book are:
     that it is easier for many people to understand new concepts by
     seeing them in action.
 
+[Top](#top)
+
 # What’s different about this book?
 
 There are already several great Epidemiology textbooks out there. How is
@@ -80,11 +84,15 @@ uses a lot of data simulation to *show* (as opposed to just *discuss*)
 many of the complex topics discussed in this text. 3. This book teaches
 readers how to *use* R to *practice* epidemiology.
 
+[Top](#top)
+
 # What is contained in this wiki?
 
 Again, this wiki is primarily intended to be used to record procedures
 for authoring, developing, and formatting the book. Using the sidebar to
 the right ➡️
+
+[Top](#top)
 
 **Footnotes**
 
