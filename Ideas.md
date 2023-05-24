@@ -28,6 +28,9 @@ Welcome to the R for Epidemiology wiki!
   my job is to read it, digest it, and create a simplified, applied
   version that I can use (with R4Epi) for our Epi III text.
 
+- **Statistical Modeling: A Fresh Approach:** I particularly like how
+  Daniel Kaplan descibes models.
+
 # R half of the book
 
 ## VII Presenting Results
@@ -86,6 +89,8 @@ number needed to harm (Szklo, sec. 3.2.2) \* Absolute risk reduction
 (Szklo, sec. 3.2.2) \* Population attributable risk (Szklo, sec. 3.2.2)
 \* Percent population attributable risk (Szklo, sec. 3.2.2) \* Point
 prevalence rate ratio (Szklo, sec. 3.3)
+
+Add a discussion of what models (Daniel Kaplan’s version) are.
 
 ## Measurement of event occurrence
 
