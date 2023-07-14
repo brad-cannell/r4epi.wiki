@@ -1,16 +1,7 @@
-# Welcome to the R for Epidemiology wiki!
+Welcome to the R for Epidemiology wiki!
+================
 
 <!-- Ideas.md is generated from Ideas.qmd Please edit that file -->
-
-# Don’t update this wiki!
-
-2023-07-13: Make all updates to the [R4Epi Quarto
-Wiki](https://github.com/brad-cannell/r4epi_quarto/wiki) instead. At
-some point in the near future, it will be the primary R4Epi repository.
-We are just keeping this wiki for as a historical record.
-
-<hr>
-<!-- ====================================================================== -->
 
 # For the structure of epi chapters
 

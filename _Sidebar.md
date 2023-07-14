@@ -5,7 +5,14 @@
 * [[Home]]
 
 ## Authoring Procedures
+
 * [[Structure]]   
-* [[Formatting]]
+* [[Formatting]]  
+* [[Emphasizing Text]]  
 * [[Cache]]
 * [[Ideas]]   
+* [[Publishing]]
+
+## Wiki maintenance
+
+* [[Wiki SOP]]

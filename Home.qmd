@@ -3,14 +3,7 @@ title: "Welcome to the R for Epidemiology wiki!"
 format: gfm
 ---
 
-<!-- Home.md is generated from Home.qmd Please edit that file -->
-
-# Don't update this wiki!
-
-2023-07-13: Make all updates to the [R4Epi Quarto Wiki](https://github.com/brad-cannell/r4epi_quarto/wiki) instead. At some point in the near future, it will be the primary R4Epi repository. We are just keeping this wiki for as a historical record.
-
-<hr> 
-<!-- ====================================================================== -->
+<!-- This .md file is generated from a qmd of the same name. Please edit that file -->
 
 Welcome to the wiki for the [R for Epidemiology (R4Epi) textbook](https://www.r4epi.com/)! This wiki is primarily intended to be used to record procedures for authoring, developing, and formatting the book.
 
