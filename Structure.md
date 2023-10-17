@@ -3,14 +3,16 @@
 <!-- Structure.md is generated from Structure.qmd Please edit that file -->
 
 - Each chapter should be a single contained idea.  
-- Each chapter should start with a picture.
-  - Actully, I don’t think we want to do this anymore.
-- After the picture there should be a TL;DR.  
-- Incorporate stories and visual aids.  
-- Maybe every chapter doesn’t need to include stories. Maybe some
-  chapters can be closer to purely technical guides. Is there some
-  give-and-take there?  
-- Try to gather the stories from many different kinds of people.
+- I don’t think we actually need the pictures at the beginning of the
+  chapters, the main points at the top of the chapter, or the summary at
+  the end of the chapter. I looked at several other books and most of
+  them don’t have these elements. Additionally, the Quarto book comes
+  built-in with a table of contents, of and within, chapters.
+- Incorporate stories and visual aids.
+  - Maybe every chapter doesn’t need to include stories. Maybe some
+    chapters can be closer to purely technical guides. Is there some
+    give-and-take there?  
+  - Try to gather the stories from many different kinds of people.
 
 ## Other ideas
 
