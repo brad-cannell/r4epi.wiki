@@ -6,7 +6,7 @@
 
 ## Authoring Procedures
 
-* [[Structure]]   
+* [[Book Structure]]   
 * [[Formatting]]  
 * [[Emphasizing Text]]  
 * [[Cache]]
