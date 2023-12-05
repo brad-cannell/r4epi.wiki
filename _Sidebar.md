@@ -6,6 +6,7 @@
 
 ## Authoring Procedures
 
+* [[Creating Content]]
 * [[Structure]]   
 * [[Formatting]]  
 * [[Emphasizing Text]]  
