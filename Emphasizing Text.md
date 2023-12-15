@@ -31,7 +31,9 @@ Capitalize the names of applications.
 
 [Hyperlink](#keywords) a keyword or phrase if it is a keyword or phrase
 that we would want to define in the
-[glossary](https://www.r4epi.com/appendix-a-glossary.html).
+[glossary](https://www.r4epi.com/appendix-a-glossary.html). Instructions
+for linking key words to the glossary can be found in the [Test Quarto
+Book](https://brad-cannell.github.io/test_quarto_book/chapters/cross_references/cross_references.html#glossary).
 
 - **Do this**: [Console](https://www.r4epi.com/appendix-a-glossary.html)
 - **Do not do this**: **Console**, *Console*
