@@ -1,10 +1,12 @@
 
-<!-- Creating Content.md is generated from Creating Content.qmd Please edit that file -->
+<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->
 
 This page contains notes about creating new content for R4Epi authors
 and contributors.
 
 ## Page contents
+
+<!-- If you add new sections, add them to the TOC here -->
 
 - [Start with PowerPoint](#start-with-powerpoint)
 - [Creating graphics](#creating-graphics)

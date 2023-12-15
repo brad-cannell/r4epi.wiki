@@ -1,6 +1,17 @@
-# Ideas for Improving R4Epi
 
-# Other texts/resources to use for inspiration
+<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->
+
+This page contains notes on future improvements for R4Epi.
+
+## Page contents
+
+<!-- If you add new sections, add them to the TOC here -->
+
+- [Other texts and resources to use for
+  inspiration](other-texts-and-resources-to-use-for-inspiration)
+- [Ideas for new chapters](ideas-for-new-chapters)
+
+# Other texts and resources to use for inspiration
 
 - **Modern Epidemiology**:
   https://shop.lww.com/Modern-Epidemiology/p/9781451193282
@@ -14,6 +25,8 @@
 
 - **Statistical Modeling: A Fresh Approach:** I particularly like how
   Daniel Kaplan describes models.
+
+[Top](#top)
 
 # Ideas for new chapters
 
@@ -35,3 +48,5 @@ board](https://github.com/orgs/brad-cannell/projects/3/views/4).
 
 We would like to eventually add a part on using Bayesian statistics.
 Keep it very applied.
+
+[Top](#top)

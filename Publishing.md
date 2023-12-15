@@ -1,30 +1,44 @@
-# Rendering
+# Page contents
 
-<!-- This .md file is generated from a qmd of the same name. Please edit that file -->
+<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->
 
 After we make changes or additions to the book’s qmd files, we need to
 render and publish the book again. This page contains instructions for
 doing so.
+
+<!-- If you add new sections, add them to the TOC here -->
+
+- [Rendering](rendering)
+- [Publishing to GitHub pages](publishing-to-github-pages)
+- [Broken URLs](broken-urls)
+
+# Rendering
 
 We can render the files by clicking the Render button in RStudio, and
 this works well for *previewing* individual chapters. To render the
 entire book – especially in multiple formats (e.g., HTML and PDF) at the
 same time – type `quarto render` into the terminal.
 
-    ```{bash}
-    quarto render
-    ```
+```` markdown
+```{bash}
+quarto render
+```
+````
 
-## Publishing to GitHub pages
+[Top](#top)
+
+# Publishing to GitHub pages
 
 [This article](https://quarto.org/docs/publishing/github-pages.html)
 gives great instructions for publishing to GitHub. Briefly, type
 `quarto publish gh-pages` in the terminal after committing and pushing
 to the GitHub repo.
 
-    ```{bash}
-    quarto publish gh-pages
-    ```
+```` markdown
+```{bash}
+quarto publish gh-pages
+```
+````
 
 A few gotchas:
 
@@ -37,7 +51,9 @@ A few gotchas:
     If the published version of the book looks or behaves differently
     than the local files on our computer, this is a likely cause.
 
-## Broken URLs
+[Top](#top)
+
+# Broken URLs
 
 We’d like to implement some kind of automatic checks for broken links in
 the book. There is an open
@@ -53,3 +69,5 @@ about this.
 For now, just remember to periodically check for broken links using the
 [dead link checker
 website](https://www.deadlinkchecker.com/website-dead-link-checker.asp).
+
+[Top](#top)

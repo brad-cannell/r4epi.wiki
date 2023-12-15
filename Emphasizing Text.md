@@ -1,9 +1,13 @@
 
-<!-- This .md file is generated from a qmd of the same name. Please edit that file -->
+<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->
 
 Use the following conventions to emphasize keywords, concepts, code
 snippets, and other words or phrases that need to stand out or be
 emphasized.
+
+## Page contents
+
+<!-- If you add new sections, add them to the TOC here -->
 
 - [Application names](#application-names)
 - [Keywords](#keywords)
@@ -20,6 +24,8 @@ Capitalize the names of applications.
 
 - **Do this**: Microsoft Word, RStudio.
 - **Do not do this**: microsoft word, rstudio.
+
+[Top](#top)
 
 # Keywords
 
@@ -49,6 +55,8 @@ designed to make words stand out, only one at a time is necessary.”
 - **Do not do this**: We do NOT want to coerce participants into signing
   the consent form.
 
+[Top](#top)
+
 # R Code
 
 Snippets of programming code should be surrounded by backticks. This
@@ -65,6 +73,8 @@ name with the double colon syntax. This
 - **Do this**: `dplyr::select()`, `min()`.
 - **Do not do this**: dplyr::select(), **dplyr::select()**,
   *dplyr::select()*, “dplyr::select()”, min()
+
+[Top](#top)
 
 # R Package Names
 
@@ -90,6 +100,8 @@ If it does, consider using the tooltip as its name.
 - **Do this**: Click the `Find/Replace` button in RStudio.
 - **Do not do this**: Click the **Find/Replace** button in RStudio.
 
+[Top](#top)
+
 # File Paths
 
 All file paths should be surround by backticks when they are mentioned
@@ -99,6 +111,8 @@ in the text.
 - **Do not do this**:
   “/Users/bradcannell/Desktop/NTRHD/my_study_data.csv”.
 
+[Top](#top)
+
 # File and Folder Names
 
 All file paths should be surround by backticks when they are mentioned
@@ -106,3 +120,5 @@ in the text.
 
 - **Do this**: `my_study_data.csv`.
 - **Do not do this**: “my_study_data.csv”.
+
+[Top](#top)

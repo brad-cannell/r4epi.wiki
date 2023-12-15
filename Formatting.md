@@ -1,9 +1,11 @@
 
-<!-- Formatting.md is generated from Formatting.qmd Please edit that file -->
+<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->
 
 This page contains formatting notes for R4Epi authors and contributors.
 
-# Page contents
+## Page contents
+
+<!-- If you add new sections, add them to the TOC here -->
 
 - [Textbook versions](#textbook-versions)
 - [Emphasizing text](#emphasizing-text)

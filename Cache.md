@@ -1,16 +1,25 @@
-Cache
-================
 
-<!-- Code Chunks.md is generated from Code Chunks.qmd Please edit that file -->
+<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->
 
 This wiki page is about caching code chunks.
 
-## Useful resources
+## Page contents
+
+<!-- If you add new sections, add them to the TOC here -->
+
+- [Useful resources](#useful-resources)
+- [Caching guidelines for R4Epi](caching-guidelines-for-r4epi)
+
+# Useful resources
 
 - [R Markdown Cookbook, Chapter 11, Chunk
   Options](https://bookdown.org/yihui/rmarkdown-cookbook/cache.html)
+- [Test Quarto Book chapter on
+  caching](https://brad-cannell.github.io/test_quarto_book/chapters/code_chunks.html#code-run-time)
 
-## Caching guidelines for R4Epi
+[Top](#top)
+
+# Caching guidelines for R4Epi
 
 > We do not recommend that you set the chunk `option cache = TRUE`
 > globally in a document. Caching can be fairly tricky. Instead, we
@@ -51,3 +60,5 @@ Actually, it seems like the
 `cache.invalidate.if = tools::md5sum('file_name.ext'` might be causing
 the code chunks to invalidate every time we build the book. We will
 remove that code chunk option for now and see if it causes any problems.
+
+[Top](#top)

@@ -17,7 +17,7 @@ repository.
 This wiki can be edited directly through the web browser or cloned
 locally and edited in the `r4epi.wiki` file.
 
-# Contents
+## Page contents
 
 <!-- If you add new sections, add them to the TOC here -->
 

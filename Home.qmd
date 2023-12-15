@@ -11,13 +11,14 @@ If you notice an error or typo in the book, please see the [Contributing to R4Ep
 
 This wiki can be edited directly through the web browser or cloned locally and edited in the `r4epi.wiki` file.
 
-# Contents
+## Page contents
 
 <!-- If you add new sections, add them to the TOC here -->
 
-* [Goals](#goals)
-* [What’s different about this book?](#whats-different-about-this-book)
-* [What is contained in this wiki?](what-is-contained-in-this-wiki)
+- [Goals](#goals)
+- [What’s different about this book?](#whats-different-about-this-book)
+- [What is contained in this wiki?](what-is-contained-in-this-wiki)
+
 
 # Goals
 
@@ -37,6 +38,7 @@ The goals of this book are:
 
 [Top](#top)
 
+
 # What’s different about this book?
 
 There are already several great Epidemiology textbooks out there. How is this book different?
@@ -45,6 +47,7 @@ There are already several great Epidemiology textbooks out there. How is this bo
 3. This book teaches readers how to _use_ R to _practice_ epidemiology.
 
 [Top](#top)
+
 
 # What is contained in this wiki?
 
